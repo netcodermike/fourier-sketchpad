@@ -20,6 +20,8 @@ Start with the provided example. Adjust the controls and select **Update** to re
 
 The waveform is the sum of the chosen sine terms. The spectrum shows the magnitude of each coefficient. A negative coefficient reverses that sine term.
 
+Set **Waveform display** to **Combined and individual terms** to see each active contribution underneath the sum. The spectrum marks whole harmonic numbers, and the root-mean-square amplitude summarizes the combined waveform over a full cycle.
+
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
