@@ -11,7 +11,7 @@ Combine sinusoidal harmonics and inspect the waveform and its frequency spectrum
 Serve the repository with Python 3, then open http://127.0.0.1:8000/ in a current browser.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python serve.py
 ```
 
 Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
@@ -25,3 +25,11 @@ Set **Waveform display** to **Combined and individual terms** to see each active
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+## Harmonic power share
+
+Inspect each harmonic’s share of mean-square amplitude and see the RMS left after removing that term, including silent input.
+
+Run `node --test insight.test.mjs` for additional checks.
+
+![Example of the new controls](docs/study.webp)
